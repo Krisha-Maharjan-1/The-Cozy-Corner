@@ -1,0 +1,8 @@
+# WordPress & OS Junk
+.DS_Store
+*.log
+wp-content/cache/
+wp-content/uploads/wc-logs/
+python_packages/
+export_db.php
+wp-config.php
