@@ -1,3 +1,4 @@
+
 # The Cozy Corner — E-Commerce Web Application
 
 **The Cozy Corner** is a modern e-commerce web platform for home decor and furniture operating in Nepal. Built on WordPress and WooCommerce, it features custom customer registration, Nepal shipping zones, 13% VAT tax calculation, and payment gateway integration with **eSewa** and **Khalti** (featuring HMAC-SHA256 signature verification).
@@ -45,3 +46,7 @@
 4. **Access the Application**:
    - Storefront: `http://localhost/thecozycorner/`
    - Admin Panel: `http://localhost/thecozycorner/wp-admin/`
+
+# The-Cozy-Corner
+Cozy Corner is an e-commerce website which is designed for premium home decor items .
+ 02716ed39729aac5a3768fe9a72a3a9fc397d2fb
